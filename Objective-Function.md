@@ -25,6 +25,6 @@ M = {M<sub>sk</sub> | s &isin; I<sub>S</sub>, k &isin; K<sup>\*</sup>} : Skill m
 
 ![C = \big\{\min_{i \in I_G} \max_{s \in G_i} M_s_k | k \in K^*\big\}](http://www.sciweavers.org/tex2img.php?eq=C%20%3D%20%5Cbig%5C%7B%5Cmin_%7Bi%20%5Cin%20I_G%7D%20%5Cmax_%7Bs%20%5Cin%20G_i%7D%20M_s_k%20%7C%20k%20%5Cin%20K%5E%2A%5Cbig%5C%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
 
-![evenlySkilled = \big(\min_{k \in K^*} C_k\big) \sum_{k \in K^*} C_k](http://bit.ly/1FKbJnn)
+![evenlySkilled = \big(\min_{k \in K^*} C_k\big) \sum_{k \in K^*} C_k](http://www.sciweavers.org/tex2img.php?eq=evenlySkilled%20%3D%20%5Cmin_%7Bk%20%5Cin%20K%5E%2A%7D%20C_k%20%5Csum_%7Bk%20%5Cin%20K%5E%2A%7D%20C_k&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
 
 #### Friends and Foes
