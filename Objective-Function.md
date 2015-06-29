@@ -13,7 +13,7 @@ _S = { S<sub>i</sub> | i &isin; I<sub>S</sub> }_ : Set of students
 _K<sup>\*</sup>_ : Set of all skills  
 _K<sup>g</sup>_ : Set of global skills (per course)  
 _K = { K<sub>i</sub> | i &isin; I<sub>G</sub> }_ : Set of skills per group  
-_M = { M<sub>sk</sub> | s &isin; I<sub>S</sub>, k &isin; K<sup>\*</sup> }_ : Skill matrix (sparse)
+_M = { M<sub>sk</sub> | s &isin; I<sub>S</sub>, k &isin; K<sup>\*</sup> }_ : Skill matrix (sparse)  
 _P = { P<sub>sg</sub> | s &isin; I<sub>S</sub>, g &isin; I<sub>G</sub> }_ : Preference matrix (sparse)
 
 
@@ -31,12 +31,12 @@ _P = { P<sub>sg</sub> | s &isin; I<sub>S</sub>, g &isin; I<sub>G</sub> }_ : Pref
 
 #### Friends and Foes
 
-![F_{s'}_{s''} = \begin{cases} -w' & \text{if s'' is a foe of s'} \\ 0 & \text{if s' doesn't care about s''} \\ +w' & \text{if s'' is a friend of s'} \end{cases}](http://mathurl.com/q6odefs.png)
+![F_{s'}_{s''} = \begin{cases} -w' & \text{if s'' is a foe of s'} \\ 0 & \text{if s' doesn't care about s''} \\ +w' & \text{if s'' is a friend of s'} \end{cases}](http://mathurl.com/q6odefs.png)  
 where w' is the local weight of student s' on this criterion.
 
 ![friendsFoes = \sum_{i \in I_G} \sum_{s' \in G_i} \sum_{s'' \in G_i} F_{s'}_{s''}](http://mathurl.com/ocxoyna.png)
 
 #### Group Preferences
 
-![groupPrefs = \sum_{i \in I_G} \sum_{s \in G_i} w P_s_i](http://mathurl.com/pul2lrw.png)
+![groupPrefs = \sum_{i \in I_G} \sum_{s \in G_i} w P_s_i](http://mathurl.com/pul2lrw.png)  
 where w is the local weight of student s on this criterion.
