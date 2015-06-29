@@ -11,8 +11,8 @@ First, some common definitions:
 - _G = { G<sub>i</sub> | i &isin; I<sub>G</sub> }_ : Set of groups
 - _S = { S<sub>i</sub> | i &isin; I<sub>S</sub> }_ : Set of students
 - _K<sup>\*</sup>_ : Set of all skills
-- _K<sup>g</sup>_ : Set of global skills (per course)
-- _K = { K<sub>i</sub> | i &isin; I<sub>G</sub> }_ : Set of skills per group
+- _K<sup>g</sup> &sube; K<sup>\*</sup>_ : Set of global skills (per course)
+- _K = { K<sub>i</sub> | i &isin; I<sub>G</sub>, K<sub>i</sub> &sube; K<sup>\*</sup> }_ : Set of skills per group
 - _M = { M<sub>sk</sub> | s &isin; I<sub>S</sub>, k &isin; K<sup>\*</sup> }_ : Skill matrix (sparse)
 - _P = { P<sub>sg</sub> | s &isin; I<sub>S</sub>, g &isin; I<sub>G</sub> }_ : Preference matrix (sparse)
 
