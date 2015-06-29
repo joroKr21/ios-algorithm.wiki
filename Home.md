@@ -1,8 +1,8 @@
-## Welcome to the IoS-Algorithm wiki!
+## Welcome to the groupBy algorithm wiki!
 
-We're designing and implementing a matching algorithm for assigning students to project groups based on various constraints and optimization criteria, e.g. stable pairs, equal distribution of skills and/or students, group diversity or homogeneity, friends and foes, etc. In this wiki you can find more information about the internals of the algorithm, the theory behind it and how specific constraints are modeled in the solver.
+We're designing and implementing a matching algorithm for assigning students to project groups based on various constraints and optimization criteria, e.g. even distribution of skills, group diversity, student preferences, friends and foes, etc. In this wiki you can find more information about the internals of the algorithm, the theory behind it and how specific constraints are modeled in the solver.
 
-Because this is in general an NP-hard [1] problem, finding on optimal solution would involve evaluating all possible assignments, which makes it unfeasible even for small problem sizes. We take a heuristic approach by trying to optimize a target function. The resulting solution might not be globally optimal, but it should be statistically better than a random assignment.
+Because this is in general an NP-hard [1] problem, finding on optimal solution would involve evaluating all possible assignments, which makes it unfeasible even for small problem sizes. We take a heuristic approach by trying to optimize an objective function. The resulting solution might not be globally optimal, but it should be statistically better than a random assignment.
 
 The design of our algorithm follows closely the solution proposed by Hübscher [2] with some modifications and extensions. The following sections represent the gist of it.
 
