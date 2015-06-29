@@ -42,7 +42,7 @@ Note that some criteria are global (i.e. calculated over the whole assignment) w
     We also want to allow students to specify friends, with which they would like to be in the same group. For completeness, we show the formula that works for friends and foes, but the algorithm doesn't expose the foes functionality. This is a local criterion, so per student weights are supported.
 
     ![F_{s'}_{s''} = \begin{cases} -w' & \text{if s'' is a foe of s'} \\ 0 & \text{if s' doesn't care about s''} \\ +w' & \text{if s'' is a friend of s'} \end{cases}](http://mathurl.com/q6odefs.png)  
-where w' is the local weight of student s' on this criterion.
+where _w'_ is the local weight of student _s'_ on this criterion.
 
     ![friendsFoes = \sum_{i \in I_G} \sum_{s' \in G_i} \sum_{s'' \in G_i} F_{s'}_{s''}](http://mathurl.com/ocxoyna.png)
 
@@ -51,4 +51,4 @@ where w' is the local weight of student s' on this criterion.
     One of the classic optimization criteria for solving the assignment problem is letting students express their preferences for a group. In this implementation, we also consider this factor, but it's not a strict requirement to have stable pairs. Also, we opted for a weighted map of preferences instead of an ordered list for more flexibility. In this setup, stable pairs don't make sense any more. Note that this is a local criterion, so per student weights are supported.
 
     ![groupPrefs = \sum_{i \in I_G} \sum_{s \in G_i} w P_s_i](http://mathurl.com/pul2lrw.png)  
-where w is the local weight of student s on this criterion.
+where _w_ is the local weight of student _s_ on this criterion.
