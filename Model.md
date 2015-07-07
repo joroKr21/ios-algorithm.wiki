@@ -53,7 +53,7 @@ type Group = {
   id:        Int,
   minSize:   Int,
   maxSize:   Int,
-  mandatory: Boolean,
+  mandatory: Boolean,     // optional
   name:      String,      // optional
   skills:    List[String] // optional
 }
