@@ -1,4 +1,4 @@
-## Model
+## Models
 In this section we describe the data schema of the algorithm. Most of the input is immutable as the actual assignment is based only on references. The data has a hierarchical structure. Each instance of the algorithm deals with one course at a time, and each course is a separate run of the solver.
 
 ### Course
