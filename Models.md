@@ -9,8 +9,13 @@ type Course = {
   endpoints: Endpoints,
   students:  List[Student],
   groups:    List[Group],
-  skills:    List[String],        // optional
-  weights:   Map{String => Float} // optional
+  skills:    List[String],   // optional
+  weights:   {
+    maximallyDiverse: Float, // optional
+    evelySkilled:     Float, // optional
+    friendsAndFoes:   Float, // optional
+    groupPreferences: Float  // optional
+  } // optional
 }
 ```
 
@@ -37,13 +42,16 @@ type Endpoints = {
 ```scala
 type Student = {
   id:          Int,
-  name:        String,                // optional
-  mandatory:   Boolean,               // optional
-  skills:      Map{String => Double}, // optional
-  weights:     Map{String => Double}, // optional
-  preferences: Map{Int => Double},    // optional
-  friends:     List[Int],             // optional
-  foes:        List[Int]              // optional
+  name:        String,               // optional
+  mandatory:   Boolean,              // optional
+  skills:      Map{String => Float}, // optional
+  weights:     {
+    friendsAndFoes:   Float, // optional
+    groupPreferences: Float  // optional
+  }, // optional
+  preferences: Map{Int => Float},    // optional
+  friends:     List[Int],            // optional
+  foes:        List[Int]             // optional
 }
 ```
 
