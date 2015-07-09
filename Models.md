@@ -12,7 +12,7 @@ type Course = {
   skills:    List[String],   // optional
   weights:   {
     maximallyDiverse: Float, // optional
-    evelySkilled:     Float, // optional
+    evenlySkilled:    Float, // optional
     friendsAndFoes:   Float, // optional
     groupPreferences: Float  // optional
   } // optional
