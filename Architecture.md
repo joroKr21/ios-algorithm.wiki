@@ -24,13 +24,13 @@ Starting Docker
 Installing and running the environment on Docker is as easy as executing the following commands:
 
 #### Setup: only the first time
-```
+```shell
 $ git clone https://github.com/juancroca/ios.git .
 $ sudo apt-get install docker docker-compose
 ```
 
 #### Run
-```
+```shell
 $ docker-compose build
 $ docker-compose up -d
 ```
@@ -44,7 +44,7 @@ Notice that we pass a “-d” flag; this starts Compose in daemon mode, meaning
 #### Stopping Docker
 To stop docker, simply issue the following command:
 
-```
+```shell
 $ docker-compose stop
 ```
 
@@ -54,13 +54,13 @@ Note that this only works in the root directory of the project. Docker-compose r
 
 To fetch a new version of the server, we have to fetch and merge the new version from github:
 
-```
+```shell
 $ git fetch && git pull
 ```
 
 To run it, execute:
 
-```
+```shell
 $ docker-compose build
 $ docker-compose up
 ```
@@ -70,7 +70,7 @@ This will automatically kill any older versions that may be running and replace 
 View running instances
 To see whether all containers are up and running:
 
-``` 
+```shell
 $ docker ps
 ```
 
