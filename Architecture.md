@@ -25,13 +25,15 @@ Installing and running the environment on Docker is as easy as executing the fol
 
 #### Setup: only the first time
 ```
-git clone https://github.com/juancroca/ios.git .
-sudo apt-get install docker docker-compose
+$ git clone https://github.com/juancroca/ios.git .
+$ sudo apt-get install docker docker-compose
 ```
 
 #### Run
+```
 $ docker-compose build
 $ docker-compose up -d
+```
 
 Running Docker on a Mac requires a little more user interaction. OSX does not natively support some of the kernel features Docker needs. To avoid this, one can run Docker inside a Linux virtual machine. The common way to do this is by using boot2docker. For further explanation and installation details (which may change), we refer to the site: FILL IN SITE
 
@@ -39,22 +41,29 @@ When issuing these commands, the latest versions of the server and algorithm are
 
 Notice that we pass a “-d” flag; this starts Compose in daemon mode, meaning that the process will continue after the current user has logged out.
 
-Stopping Docker
+#### Stopping Docker
 To stop docker, simply issue the following command:
 
+```
 $ docker-compose stop
+```
 
 Note that this only works in the root directory of the project. Docker-compose requires the configuration files (docker-compose.yml and the Dockerfile files) to work, which it can’t find if these commands are issued from another folder.
 
-Deploying new versions
+#### Deploying new versions
+
 To fetch a new version of the server, we have to fetch and merge the new version from github:
 
+```
 $ git fetch && git pull
+```
 
 To run it, execute:
 
+```
 $ docker-compose build
 $ docker-compose up
+```
 
 This will automatically kill any older versions that may be running and replace them with the updated versions. Also, this will automatically update the algorithm: our startup scripts always fetch the latest version.
 
