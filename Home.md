@@ -5,7 +5,7 @@ The objective of this research is to solve the following problem statement:
 
 > How can you distribute a set of _N_ students over a set of _G_ project groups in an optimal way?
 
-In order to solve this we first have to define the last part of the research question and explain what an optimal exactly means in this perspective. This has actually two different parts: pedagogical and computational optimal.
+In order to solve this we first have to define the last part of the research question and explain what optimal exactly means in this perspective. This has actually two different parts: pedagogical and computational optimal.
 
 From a pedagogically perspective an optimal way means maximizing learning for each individual student in the group. This boils down in two different questions. First, which students should be assigned to the same group in order to maximize the group project’s learning effectiveness? Second, once a set of criteria has been decided on, how is an optimal group assignment found?
 
