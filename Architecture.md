@@ -69,7 +69,11 @@ This will automatically kill any older versions that may be running and replace 
 
 View running instances
 To see whether all containers are up and running:
-bramleenders@arrakis:~/Rails/ios (master) $ docker ps
+
+``` 
+$ docker ps
+```
+
 CONTAINER ID    IMAGE            COMMAND              CREATED          STATUS         PORTS                       NAMES
 e2361743cf36    ios_ruby:latest  "/sbin/my_init"      31 minutes ago   Up 2 seconds   0.0.0.0:80->80/tcp, 443/tcp ios_ruby_1          
 305afbcf932e    ios_scala:latest "sbt run jetty"      31 minutes ago   Up 3 seconds   8080/tcp                    ios_scala_1         
