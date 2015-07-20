@@ -13,10 +13,6 @@ From a computationally perspective this problem is in general an NP-hard [1] pro
 
 Our objective is to design and implement a matching algorithm for assigning students to project groups based on various constraints and optimization criteria, e.g. even distribution of skills, group diversity, student preferences, friends and foes, etc. In this wiki you can find more information about the internals of the algorithm, the theory behind it and how specific constraints are modeled in the solver.
 
-This has multiple applications in 
-
-
-
 The design of our algorithm follows closely the solution proposed by Hübscher [2] with some modifications and extensions. The following sections represent the gist of it.
 
 ### Related Work
