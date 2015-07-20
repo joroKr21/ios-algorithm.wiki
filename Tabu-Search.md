@@ -30,7 +30,7 @@ In our implementation of the tabu search algorithm, we allow the following moves
 
     <img src="https://www.lucidchart.com/publicSegments/view/55acfdb3-6d40-40d8-ba72-0b840a00800d/image.png" height="250px"/>
 
-    Fill an empty group with students from the waiting list. The number of students should be equal or greater than the minimum size of the group.
+    Fill an empty group with students from the waiting list. The number of students should be equal or greater than the minimum size and equal or less than the maximum size of the group.
 
 ### References
 
