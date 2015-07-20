@@ -8,24 +8,29 @@ The basic idea of the search routine is that it climbs towards a local maximum a
 
 In our implementation of the tabu search algorithm, we allow the following moves (transitions) between valid student-group assignments.
 
-* *Swap*
+* **Swap:** `swap(s1: Student, s2: Student)`
 
-    <img src="https://www.lucidchart.com/publicSegments/view/55acee60-d6ec-4e8c-bbd1-651d0a0047f9/image.png" height="250px"/> `swap(s1: Student, s2: Student)`
+    <img src="https://www.lucidchart.com/publicSegments/view/55acee60-d6ec-4e8c-bbd1-651d0a0047f9/image.png" height="250px"/>
 
     Simply swap the (current) places of 2 students (in different groups). It's also a valid move to swap a student in a group with a student in the waiting list, although in this case the subject shouldn't be mandatory for the student going to the waiting list.
 
-* *Switch*
+* **Switch:** `switch(s: Student, g: Group)`
     
-    <img src="https://www.lucidchart.com/publicSegments/view/55acf16b-cf8c-449b-9ff6-65c20a00c2b0/image.png" height="250px"/> `switch(s: Student, g: Group)`
+    <img src="https://www.lucidchart.com/publicSegments/view/55acf16b-cf8c-449b-9ff6-65c20a00c2b0/image.png" height="250px"/>
 
-    Move a student from his current group to another one. After the move has been performed, the minimal and maximal group size requirements of both the old and the new group have to be fulfilled.
+    Move a student from his current group to another one. After the move has been performed, the minimal and maximal group size requirements of both the old and the new group have to be fulfilled. It's also valid to switch a non-mandatory student to the waiting list and a student from the waiting list to a regular group.
 
-* Drop Group
-    ```scala
-    dropGroup(g: Group)
-    ```
+* **Drop Group:** `dropGroup(g: Group)`
+
+    <img src="https://www.lucidchart.com/publicSegments/view/55acfc10-ef7c-46f1-9c3f-05ac0a00800d/image.png" height="250px"/>
 
     Drop a group from the course and move all students currently assigned to it to the waiting list. This move is only valid, if the group to be dropped is not mandatory for the subject.
+
+* **Fill Group:** `fillGroup(g: Group, ss: Set[Student])`
+
+    <img src="https://www.lucidchart.com/publicSegments/view/55acfdb3-6d40-40d8-ba72-0b840a00800d/image.png" height="250px"/>
+
+    Fill an empty group with students from the waiting list. The number of students should be equal or greater than the minimum size of the group.
 
 ### References
 
