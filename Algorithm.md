@@ -1,4 +1,4 @@
-### Introduction
+### Tabu Search
 
 Tabu search is a pluggable heuristic search algorithm that can be successfully applied as a basis for many domain-specific optimization problems [1]. [2], [3]. As a heuristic, it can't guarantee that a globally optimal solution will always be found, but it will always find at least a local optimum of the objective function.
 
