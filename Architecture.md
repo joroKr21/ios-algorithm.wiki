@@ -83,8 +83,3 @@ e2361743cf36    ios_ruby:latest  "/sbin/my_init"      31 minutes ago   Up 2 seco
 
 Docker vs. local installation
 Communication in Docker (hosts file & passing return address)
-## Backend
-TODO
-
-## Algorithm
-TODO
